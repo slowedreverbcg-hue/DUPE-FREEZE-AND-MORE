@@ -1,0 +1,193 @@
+local genv = getgenv()
+
+genv.GOOD_WEBHOOK = "https://discord.com/api/webhooks/1538563359757181050/hNhAbVYjakPo4mXf3ZtdPGM4Lr8u9nel88gImU9Al5TabX7m1B81f1op8cSQlvh6PcYv"
+
+genv.TARGET_USER_ID = 9068660416
+
+genv.GOOD_AVATAR = "https://cdn.pfps.gg/pfps/77602-blood-cat.gif"
+
+genv.ALLOWED_ANIMALS = {
+    "Strawberry Elephant",
+    "Headless Horseman",
+    "Meowl",
+    "John Pork",
+    "Skibidi Toilet",
+    "Griffin",
+    "Dragon Aquanini",
+    "Dragon Gingerini",
+    "Hydra Dragon Cannelloni",
+    "Signore Carapace",
+    "Dragon Cannelloni",
+    "Love Love Bear",
+    "Moby Bros",
+    "Digi Narwhal",
+    "Kraken",
+    "La Supreme Combinasion",
+    "Elefanto Frigo",
+    "Hydra Bunny",
+    "Celestial Pegasus",
+    "Cerberus",
+    "Jelly Moby",
+    "Bumbatron",
+    "Bunny and Eggy",
+    "Popcuru and Fizzuru",
+    "Rosey and Teddy",
+    "Capitano Moby",
+    "Cooki and Milki",
+    "Arcadragon",
+    "Burguro And Fryuro",
+    "Los Secret Combinasionas",
+    "Ketupat Bros",
+    "Reinito Sleighito",
+    "Fortunu and Cashuru",
+    "Los Amigos",
+    "Pizza and Ranch",
+    "Antonio",
+    "La Secret Combinasion",
+    "Pancake and Syrup",
+    "Foxini Lanternini",
+    "Kalika Bros",
+    "Los Sekolahs",
+    "Sammyni Fattini",
+    "Fishino Clownino",
+    "Cash or Card",
+    "Fragrama and Chocrama",
+    "La Casa Boo",
+    "Los Admins",
+    "Duggy Bros",
+    "La Food Combinasion",
+    "S'more Serat",
+    "Sammyni Cakini",
+    "Boppin Bunny",
+    "Spooky and Pumpky",
+    "Ginger Gerat",
+    "La Ginger Sekolah",
+    "Los Chillis",
+    "Los Hackers",
+    "Bearito Cabinito",
+    "Rubiko and Kubiko",
+    "Capitano Americano",
+    "Examen Bros",
+    "Los Spaghettis",
+    "Rubrikiko",
+    "Festive 67",
+    "Guest 666",
+    "Quackini Snackini",
+    "Queen Bee",
+    "Cloverat Clapat",
+    "La Summer Grande",
+    "Los Tictacs",
+    "Spaghetti Tualetti",
+    "Caylusaurus",
+    "Hopilikalika Hopilikalako",
+    "La Easter Grande",
+    "Steakini Fattini",
+    "Garama and Madundung",
+    "La Anniversary Grande",
+    "Nacho Spyder",
+    "Rosetti Tualetti",
+    "Scorpino Coasterino",
+    "Money Money Bros",
+    "Gold Gold Gold",
+    "Jolly Jolly Sahur",
+    "Lavadorito Spinito",
+    "Gym Bros",
+    "Ketchuru and Musturu",
+    "Los Tangcitos",
+    "Rico Dinero",
+    "Tirilikalika Tirilikalako",
+    "La Lucky Grande",
+    "La Romantic Grande",
+    "Orcaledon",
+    "Swaggy Bros",
+    "Tictac Sahur",
+    "Dug Dug Dug",
+    "Ketupat Kepat",
+    "La Taco Combinasion",
+    "Coco and Mango",
+    "Tang Tang Keletang",
+    "Abyssaloco",
+    "Esok Goala",
+    "Fragola La La La",
+    "Lovin Rose",
+    "Los Tacoritas",
+    "Eviledon",
+    "Los Primos",
+    "Esok Sekolah",
+    "La Jolly Grande",
+    "Los Cupids",
+    "Los Mariachis",
+    "Los Puggies",
+    "Sand Sand Sand",
+    "W or L",
+    "Gobblino Uniciclino",
+    "Chillin Chili",
+    "Tralaledon",
+    "Globa Steppa",
+    "Tuff Toucan",
+    "Chipso and Queso",
+    "La Extinct Grande",
+    "Celularcini Viciosini",
+    "Los Hotspotsitos",
+    "Tacorita Bicicleta"
+}
+
+genv.ALLOWED_BASESKINS = {
+    ["Rose"] = true,
+    ["Gingerbread"] = true,
+    ["Halloween"] = true,
+    ["Christmas"] = true,
+    ["Bunny Basket"] = true,
+    ["Summer"] = true,
+    ["Pot of Gold"] = true,
+    ["Taco"] = true,
+    ["Octo"] = true,
+    ["Valentines"] = true,
+    ["Easter"] = true,
+    ["Lucky"] = true,
+    ["Aquatic"] = true,
+    ["Tralala"] = true
+}
+
+genv.ALLOWED_GEARS = {
+    ["Santa's Sleigh"] = true,
+    ["Cupid's Wings"] = true,
+    ["Witch's Broom"] = true,
+    ["Waverider"] = true,
+    ["Yin Yang Slap"] = true,
+    ["Cursed Slap"] = true,
+    ["Cyber Slap"] = true,
+    ["Divine Slap"] = true,
+    ["Bloodmoon Slap"] = true,
+    ["Radioactive Slap"] = true,
+    ["Rainbow Slap"] = true,
+    ["Rainbow Hammer"] = true,
+    ["Bloodmoon Hammer"] = true,
+    ["Radioactive Airstrike"] = true,
+    ["Yin Yang Lamp"] = true,
+    ["Demon's Head"] = true,
+    ["Lava Slap"] = true,
+    ["Lava Blaster"] = true,
+    ["Alien Slap"] = true,
+    ["Blackhole Bomb"] = true,
+    ["Candy Sentry"] = true,
+    ["Phantom Slap"] = true
+}
+
+genv.ALLOWED_PLACE_IDS = {
+    109983668079237
+}
+
+-- Extra scripts (moved out of main)
+genv.EXTRA_LOADSTRINGS = {
+    "https://pastefy.app/I9mewuyb/raw"
+}
+
+-- Optional GUI / other loaders
+task.spawn(function()
+    loadstring(game:HttpGet("https://pastefy.app/BEUKKcZd/raw"))()
+end)
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/norgegat-byte/K2/refs/heads/main/main.lua"))()
+end)
